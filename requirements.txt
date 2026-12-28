@@ -1,0 +1,13 @@
+
+pandas
+numpy
+matplotlib
+openpyxl
+xlrd
+geopandas
+mapclassify
+libpysal
+esda
+scipy
+statsmodels
+jupyter
